@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Singleton Pattern - Typescript</title>
+</head>
+<body>
+<!-- Add your site or application content here -->
+<h2>Singleton Design Pattern Example</h2>
+<script src="dist/Singleton.js"></script>
+<script>
+    const s1 = Singleton.getInstance();
+    document.writeln("<p>Singleton s1 has been created<br />")
+    s1.someAttribute = "Object A";
+    document.writeln("The s1 Singleton's attribute is " + s1.someAttribute + "</p>");
+
+    const s2 = Singleton.getInstance();
+    document.writeln("<p>Singleton s2 has been created</p>")
+
+    if (s1 === s2) {
+        document.writeln("<p>Singleton exists, s1 and s2 are the same</p>");
+    } else {
+        document.writeln("<p>Singleton failed, s1 and s2 are different</p>");
+    }
+    document.writeln("<p>The s2 Singleton's attribute is " + s2.someAttribute + ", the same as s1</p>");
+
+</script>
+
+</body>
+</html>
